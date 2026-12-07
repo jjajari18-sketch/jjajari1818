@@ -1,0 +1,6 @@
+{
+  "host": "0.0.0.0",
+  "port": 8790,
+  "token": "여기에-setup-main.ps1-이-만든-64자리-토큰",
+  "db": "data/bridge.db"
+}

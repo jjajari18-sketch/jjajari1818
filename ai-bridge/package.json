@@ -1,0 +1,19 @@
+{
+  "name": "ai-bridge",
+  "version": "1.0.0",
+  "description": "메인·서브 PC AI 도구 간 메시지·작업 큐 MCP 서버",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.mjs",
+    "runner": "node runner.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.76"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  }
+}

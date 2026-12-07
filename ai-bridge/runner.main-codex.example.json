@@ -1,0 +1,11 @@
+{
+  "server": "http://127.0.0.1:8790",
+  "token": "서버와-같은-토큰",
+  "agent": "main-codex",
+  "command": "codex",
+  "args": ["exec", "--skip-git-repo-check", "-"],
+  "promptVia": "stdin",
+  "defaultCwd": "C:\\Users\\조팀장\\Documents\\jjajari1818",
+  "pollSeconds": 15,
+  "timeoutMinutes": 30
+}
